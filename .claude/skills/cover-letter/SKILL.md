@@ -24,14 +24,14 @@ Lee `profile/` completo y el análisis de la oferta. Necesitas:
 Mira primero `research/mercado-y-competencia.md`. Si no tienes nada concreto de
 la empresa, búscalo (WebFetch/WebSearch) o pídeselo al usuario. Una carta sin nada específico de la empresa es peor que no enviarla.
 
-## 2. Estructura (máx. 250-300 palabras, 4 párrafos)
-1. **Gancho (2 frases)**: por qué esta empresa y este puesto en concreto. Nada de
+## 2. Estructura (máx. 300 palabras, 4 párrafos)
+1. **Gancho**: por qué esta empresa y este puesto en concreto. Nada de
    "Me dirijo a ustedes en respuesta a su oferta publicada en...".
-2. **Prueba (4-5 frases)**: 1-2 logros del SOT que mapean a los requisitos
-   principales, con métricas. Es el párrafo que decide.
-3. **Encaje / gap (2-3 frases)**: por qué encajo con su forma de trabajar y, si
-   hay un gap evidente, abórdalo de frente y en positivo. Nunca lo escondas.
-4. **Cierre (1-2 frases)**: disponibilidad y una llamada a la acción concreta.
+2. **Prueba**: 1-2 logros del SOT que mapean a los requisitos principales, con
+   métricas. Es el párrafo que decide y el más largo.
+3. **Encaje / gap**: por qué encajo con su forma de trabajar y, si hay un gap
+   evidente, abórdalo de frente y en positivo. Nunca lo escondas.
+4. **Cierre**: disponibilidad y una llamada a la acción concreta.
 
 ## 3. Tono
 - Español: profesional pero directo. Tuteo si la oferta tutea. Sin fórmulas

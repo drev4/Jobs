@@ -16,12 +16,14 @@ se declara como gap.
 | Comando | Qué obtienes |
 |---|---|
 | `/crear-perfil` | Rellena tu perfil desde tu CV y una entrevista corta. **Empieza por aquí** |
+| `/buscar-ofertas` | Busca en LinkedIn, InfoJobs, Tecnoempleo, Manfred, portales corporativos y regionales; **filtra por ubicación** y devuelve un ranking por encaje con **salario estimado** y veredicto provisional |
 | `/analizar-oferta` | Veredicto (APLICA YA / CON TRABAJO / TIRO LARGO / NO), % de match con rúbrica ponderada, estimación salarial con research, competencia esperada, gaps y cómo cubrirlos |
 | `/generar-cv` | CV a medida en Markdown, HTML y PDF ATS-friendly + skills a declarar + tabla de trazabilidad |
 | `/cover-letter` | Carta de presentación (solo si aporta) + versión corta para el mensaje al reclutador |
 | `/rellenar-workday` | Respuestas campo a campo para Workday, Greenhouse, SuccessFactors, InfoJobs... coherentes con el CV |
 | `/plan-entrevista` | Plan día a día hasta la entrevista: defender lo que sabes, frases honestas para los gaps, preguntas probables |
 | `/perfil-linkedin` | Titular, extracto, experiencia y aptitudes optimizados para LinkedIn Recruiter |
+| `/evaluar-empresa` | Semáforo de la empresa (opiniones, rotación, finanzas, modelo, cultura técnica) + **banda salarial realista para ti** y número a pedir |
 | `/plan-formacion` | Qué aprender para **ampliar las ofertas** a las que puedes aplicar, priorizado por gaps reales del historial |
 
 Detalles que marcan la diferencia:
@@ -68,6 +70,7 @@ entrevista. Cuanto más honesto seas aquí, mejores serán los análisis.
 ## Uso diario
 
 ```
+/buscar-ofertas Bilbao híbrido     # o "remoto", "Madrid", "País Vasco"...
 /analizar-oferta <pega aquí la oferta o su URL>
 ```
 

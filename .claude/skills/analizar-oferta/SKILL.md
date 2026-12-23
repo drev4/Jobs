@@ -36,6 +36,10 @@ Destila la oferta en:
 
 ## 2b. Research de la empresa y estimación salarial (obligatorio si no hay banda)
 
+Si `research/mercado-y-competencia.md` ya tiene una entrada
+`<Empresa> · Evaluación de empresa` (de `/evaluar-empresa`) de menos de 3 meses,
+**reutilízala** y dilo; solo completa lo específico de este puesto.
+
 El **~95% de las ofertas españolas no publica salario**, así que la ausencia de
 banda no es información: es el estado por defecto. En vez de penalizarla, hay
 que **estimar la banda** y decir con qué confianza.
@@ -86,14 +90,15 @@ principal de la candidatura y conviértelo en la primera pregunta a hacer.
 | Condiciones vs mis preferencias | 15 | Modalidad, ciudad, salario e idioma contra `07-preferencias.md` y `08-idiomas-movilidad.md` |
 | Trayectoria (¿me acerca a mi objetivo?) | 5 | Contra "Dirección a 2-3 años" |
 
-**Match final = suma ponderada, redondeada a entero.**
+**Match final = suma ponderada, redondeada a entero.** Calcúlala con un comando,
+no de cabeza.
 
 Muestra la tabla con la puntuación de cada dimensión y una frase de justificación
 por fila. Nada de números sin justificar.
 
 **Reglas de corte** (aplican después del cálculo, y se anuncian explícitamente):
-- Requisito legal no cumplido (permiso de trabajo, titulación obligatoria, idioma
-  de trabajo por debajo de mi nivel) -> match máximo 25, veredicto NO.
+- Requisito legal no cumplido (permiso de trabajo, titulación obligatoria) o mi
+  nivel de idioma por debajo del que exige la oferta -> match máximo 25, veredicto NO.
 - Red flag de `07-preferencias.md` presente -> márcalo, resta 10 puntos y explícalo.
   - **Excepción explícita: el salario no publicado NO es red flag y no resta
     nada.** Es el comportamiento del ~95% del mercado español. Se sustituye por

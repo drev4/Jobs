@@ -11,6 +11,8 @@
 - **Salario mínimo si es remoto:** <!-- € brutos/año -->
 - **Salario mínimo si implica mudanza:** <!-- € brutos/año -->
 - **Modalidad preferida:** <!-- remoto / híbrido / presencial, y si alguna penaliza -->
+- **Zona sin mudanza:** <!-- provincias o radio en coche donde un híbrido no exige mudarse (aplica el umbral de remoto) -->
+- **Ubicación por defecto para `/buscar-ofertas`:** <!-- p. ej. remoto España + híbrido en tu región -->
 - **Ciudades aceptables:** <!-- PENDIENTE -->
 - **Disponibilidad para reubicarse:** <!-- sí / no / condiciones -->
 - **Jornada:** <!-- completa / parcial -->

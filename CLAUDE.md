@@ -49,9 +49,14 @@ Fuera del SOT (se consultan **bajo demanda**, no en cada skill):
    quiero cerrar gaps antes de aplicar)
 
 ### Transversales (no dependen de una oferta)
+- `/buscar-ofertas` — busca en los principales portales, filtra por ubicación y
+  devuelve un ranking por encaje con salario estimado (triaje; las mejores pasan
+  a `/analizar-oferta`)
 - `/crear-perfil` — poblar o actualizar el SOT desde un CV y una entrevista
 - `/perfil-linkedin` — contenido completo del perfil: titular, extracto,
   experiencia, aptitudes y ajustes de visibilidad
+- `/evaluar-empresa` — semáforo rápido de una empresa (opiniones, rotación,
+  estabilidad, modelo de negocio) y banda salarial realista para un puesto
 - `/plan-formacion` — plan de estudio en un área para **ampliar el rango de
   ofertas** a las que puedo aplicar con garantías
 
@@ -81,8 +86,10 @@ competencia en dato real.
   tildes, con guiones). Todas las skills de una misma oferta escriben en **esa
   misma carpeta**; no se crean carpetas nuevas. La fecha es la del análisis y
   coincide con el nombre del fichero en `ofertas/`.
-  Las transversales van a `salidas/linkedin-<fecha>/` y
-  `salidas/plan-formacion-<area>-<fecha>.md`.
+  Las transversales van a `salidas/linkedin-<fecha>/`,
+  `salidas/plan-formacion-<area>-<fecha>.md` y
+  `salidas/busqueda-<ubicacion>-<fecha>.md`; `/evaluar-empresa` solo escribe en
+  `research/mercado-y-competencia.md`.
 - Cada análisis se registra en `profile/09-historial-candidaturas.md` (fila +
   gaps recurrentes). El research detallado va a `research/mercado-y-competencia.md`,
   no al historial: el historial se carga en cada skill y debe seguir siendo corto.
